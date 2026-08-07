@@ -1,0 +1,145 @@
+/* ===============================
+   NOVA AI Animations
+=============================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes pop{
+
+    0%{
+
+        transform:scale(.8);
+
+        opacity:0;
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-6px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:0 0 0 rgba(16,163,127,0);
+
+    }
+
+    50%{
+
+        box-shadow:0 0 20px rgba(16,163,127,.7);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 0 rgba(16,163,127,0);
+
+    }
+
+}
+
+.message{
+
+    animation:fadeIn .3s ease;
+
+}
+
+.avatar{
+
+    animation:pop .25s ease;
+
+}
+
+.logo-img{
+
+    animation:float 3s ease-in-out infinite;
+
+}
+
+.chat-input button:hover{
+
+    animation:pulse .5s ease;
+
+}
+
+#voiceBtn.recording{
+
+    animation:glow 1s infinite;
+
+}
+
+.typing span{
+
+    animation:pulse .8s infinite;
+
+}

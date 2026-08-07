@@ -1,0 +1,121 @@
+/* ===============================
+   NOVA AI THEME
+=============================== */
+
+:root{
+
+    --bg:#0f172a;
+
+    --card:#111827;
+
+    --card2:#1e293b;
+
+    --primary:#2563eb;
+
+    --secondary:#10a37f;
+
+    --text:#ffffff;
+
+    --muted:#94a3b8;
+
+    --border:rgba(255,255,255,.08);
+
+}
+
+body.light{
+
+    --bg:#f4f6fb;
+
+    --card:#ffffff;
+
+    --card2:#eef2ff;
+
+    --primary:#2563eb;
+
+    --secondary:#10a37f;
+
+    --text:#111827;
+
+    --muted:#64748b;
+
+    --border:rgba(0,0,0,.08);
+
+}
+
+body{
+
+    background:var(--bg);
+
+    color:var(--text);
+
+}
+
+.sidebar,
+.main header,
+.chat-input{
+
+    background:var(--card);
+
+}
+
+.chat-input input{
+
+    background:var(--card2);
+
+    color:var(--text);
+
+}
+
+.bubble.bot{
+
+    background:var(--card2);
+
+    color:var(--text);
+
+}
+
+.sidebar nav button{
+
+    background:var(--card2);
+
+    color:var(--text);
+
+}
+
+.sidebar nav button:hover{
+
+    background:var(--primary);
+
+}
+
+.logo-img{
+
+    filter:drop-shadow(0 0 15px #00d4ff);
+
+}
+
+.chat-input button{
+
+    background:linear-gradient(135deg,#2563eb,#10a37f);
+
+}
+
+.chat-input button:hover{
+
+    filter:brightness(1.1);
+
+}
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}

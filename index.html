@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nova AI Assistant</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<img src="assets/ChatGPT Image 5 ago 2026, 21_46_30.png" class="logo-img">
+
+<h1>NOVA AI</h1>
+
+</div>
+
+<nav>
+
+<button id="homeBtn">🏠 Home</button>
+
+<button id="chatBtn">💬 Chats</button>
+
+<button id="memoryBtn">🧠 Memory</button>
+
+<button id="voicePageBtn">🎤 Voice</button>
+
+<button id="filesBtn">📂 Files</button>
+
+<button id="settingsBtn">⚙ Settings</button>
+
+</nav>
+
+<div id="chatList"></div>
+
+</aside>
+
+<main class="main">
+
+<header>
+
+<h2>Nova AI Assistant</h2>
+
+<span>Version 2.0</span>
+
+</header>
+
+<section class="chat-area">
+
+<div id="chatContainer">
+
+<div class="message bot">
+
+<div class="avatar">🤖</div>
+
+<div class="bubble">
+
+<h4>Nova</h4>
+
+<p>Hello 👋 Welcome to Nova AI Assistant.</p>
+
+<small>Now</small>
+
+</div>
+
+</div>
+
+</div>
+
+<div id="typingBox" class="typing">
+
+<span></span>
+<span></span>
+<span></span>
+
+<p>Nova is typing...</p>
+
+</div>
+
+</section>
+<input
+type="file"
+id="fileInput"
+accept="image/*"
+hidden>
+
+<footer class="chat-input">
+
+<button id="attachBtn">📎</button>
+
+<input
+id="messageInput"
+type="text"
+placeholder="Message Nova..."
+autocomplete="off">
+
+<button id="voiceBtn">🎤</button>
+
+<button id="sendBtn">➤</button>
+
+</footer>
+
+</main>
+
+</div>
+
+<button id="scrollBottom">⬇</button>
+
+<script src="config.js"></script>
+
+<script src="js/api.js"></script>
+
+<script src="js/chat.js"></script>
+
+<script src="js/voice.js"></script>
+
+<script src="js/ui.js"></script>
+
+<script src="js/settings.js"></script>
+
+<script src="js/history.js"></script>
+
+<script src="js/storage.js"></script>
+
+<script src="js/sidebar.js"></script>
+
+<script src="js/upload.js"></script>
+
+</body>
+
+</html>
